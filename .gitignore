@@ -2,7 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-.env
 .ruff_cache/
 .pytest_cache/
 .mypy_cache/
@@ -18,3 +17,5 @@ finance_automation/frontend/build/
 .DS_Store
 Thumbs.db
 nul
+config.bat
+node_modules
