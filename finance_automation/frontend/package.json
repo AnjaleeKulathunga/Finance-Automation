@@ -16,9 +16,9 @@
     "react-scripts": "5.0.1"
   },
   "scripts": {
-    "dev": "react-scripts start",
-    "start": "react-scripts start",
-    "build": "react-scripts build"
+    "dev": "node init && react-scripts start",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build"
   },
   "proxy": "http://localhost:8000",
   "browserslist": {
